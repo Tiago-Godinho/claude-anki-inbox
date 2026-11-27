@@ -1,0 +1,5 @@
+# Runtime files: logs, the card queue, and report.json (which can hold a token)
+state/
+__pycache__/
+*.pyc
+.DS_Store
